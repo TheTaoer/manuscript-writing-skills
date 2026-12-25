@@ -1,0 +1,4 @@
+interface:
+  display_name: "通用文稿与论文写作"
+  short_description: "中英文论文与专业文稿起草、润色、文献核验、图表公式、模板排版和修订留档"
+  default_prompt: "请使用 $manuscript-writing，依据我提供的材料与模板完成文稿，核对论证、引用和图表，按需提供修订记录。"

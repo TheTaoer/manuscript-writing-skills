@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160mm" height="40mm" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">研究方法流程示例</title>
+<desc id="desc">样本筛选、特征提取、模型估计、结果检验。箭头表示阶段顺序。</desc>
+<rect width="1200" height="300" fill="white"/>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#222"/></marker></defs>
+<g fill="white" stroke="#222" stroke-width="2.4"><rect x="10" y="94" width="235" height="112"/><rect x="325" y="94" width="235" height="112"/><rect x="640" y="94" width="235" height="112"/><rect x="955" y="94" width="235" height="112"/></g>
+<g stroke="#222" stroke-width="2.4" marker-end="url(#arrow)"><path d="M251 150H318"/><path d="M566 150H633"/><path d="M881 150H948"/></g>
+<g text-anchor="middle" font-family="Microsoft YaHei, Noto Sans CJK SC, SimHei, sans-serif" font-size="34" fill="#111"><text x="127.5" y="162">样本筛选</text><text x="442.5" y="162">特征提取</text><text x="757.5" y="162">模型估计</text><text x="1072.5" y="162">结果检验</text></g>
+</svg>
